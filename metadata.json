@@ -1,0 +1,6 @@
+{
+  "name": "Kids Learning Adventure",
+  "description": "Play, Learn, Create & Explore — Interactive 365-day children's educational web application for ages 3–12.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

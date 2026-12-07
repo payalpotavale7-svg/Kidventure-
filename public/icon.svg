@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <linearGradient id="skyBg" x1="0" y1="0" x2="128" y2="128" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#2563EB" />
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="30" fill="url(#skyBg)" />
+  <path d="M22 86 C22 46, 106 46, 106 86" stroke="#F43F5E" stroke-width="8" stroke-linecap="round" fill="none" />
+  <path d="M30 86 C30 54, 98 54, 98 86" stroke="#FBBF24" stroke-width="8" stroke-linecap="round" fill="none" />
+  <path d="M38 86 C38 62, 90 62, 90 86" stroke="#34D399" stroke-width="8" stroke-linecap="round" fill="none" />
+  <!-- Cute Tiger Cub Head -->
+  <circle cx="43" cy="52" r="11" fill="#F97316" />
+  <circle cx="43" cy="52" r="6" fill="#FED7AA" />
+  <circle cx="85" cy="52" r="11" fill="#F97316" />
+  <circle cx="85" cy="52" r="6" fill="#FED7AA" />
+  <ellipse cx="64" cy="70" rx="26" ry="23" fill="#FB923C" />
+  <ellipse cx="64" cy="77" rx="18" ry="13" fill="#FFF7ED" />
+  <!-- Tiger stripes -->
+  <path d="M58 49 L64 56 L70 49" stroke="#431407" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M42 68 L48 70" stroke="#431407" stroke-width="3" stroke-linecap="round" />
+  <path d="M86 68 L80 70" stroke="#431407" stroke-width="3" stroke-linecap="round" />
+  <!-- Eyes & smile -->
+  <circle cx="54" cy="67" r="4" fill="#1E293B" />
+  <circle cx="55.3" cy="65.7" r="1.4" fill="#FFFFFF" />
+  <circle cx="74" cy="67" r="4" fill="#1E293B" />
+  <circle cx="75.3" cy="65.7" r="1.4" fill="#FFFFFF" />
+  <path d="M60 74 L68 74 L64 78 Z" fill="#F43F5E" />
+  <path d="M58 80 Q64 85 70 80" stroke="#431407" stroke-width="2.5" stroke-linecap="round" fill="none" />
+  <!-- Star accent -->
+  <path d="M100 26 L102.5 31.5 L108.5 32.2 L104 36.2 L105.2 42 L100 39 L94.8 42 L96 36.2 L91.5 32.2 L97.5 31.5 Z" fill="#FDE047" />
+</svg>
