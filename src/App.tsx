@@ -52,6 +52,29 @@ export default function App() {
   const updateSwRef = useRef<((reloadPage?: boolean) => Promise<void>) | null>(null);
 
   useEffect(() => {
+    if (import.meta.env.DEV) {
+      if ('serviceWorker' in navigator) {
+        navigator.serviceWorker
+          .getRegistrations()
+          .then((registrations) => {
+            registrations.forEach((registration) => {
+              const scriptUrl =
+                registration.active?.scriptURL ||
+                registration.waiting?.scriptURL ||
+                registration.installing?.scriptURL ||
+                '';
+              if (scriptUrl.includes('dev-sw')) {
+                void registration.unregister();
+              }
+            });
+          })
+          .catch(() => {
+            // Ignore cleanup errors in restricted frames
+          });
+      }
+      return;
+    }
+
     try {
       const updateSW = registerSW({
         immediate: true,
